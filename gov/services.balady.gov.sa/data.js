@@ -860,9 +860,9 @@ const certificates = [
     expiryDateGregorian: "2027/08/27",
     inspectionType: "مراكز التزيين النسائي",
     inspectionEndHijri: "1450/02/05",
-    licenseNumber: "461219963718",
+    licenseNumber: "",
     facilityName: "",
-    facilityNumber: "7031387025"
+    facilityNumber: ""
   },
   {
     id: "465965265396",
